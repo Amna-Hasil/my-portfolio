@@ -5,31 +5,39 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="description" content="Amina's professional IT portfolio showcasing education, technical skills and projects.">
+    <meta name="description" content="Amina's portfolio - Information Technology student at the University of Sindh, showcasing skills and web development projects.">
 
-    <title>Amina | IT Student & Aspiring Developer</title>
+    <meta name="theme-color" content="#FFF9F6">
 
-    <!-- Google Fonts -->
+    <title>Amina | IT Student & Web Developer</title>
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
 
-    <!-- CSS -->
     <link rel="stylesheet" href="css/style.css">
 
-    <!-- Icons -->
-    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://unpkg.com/lucide@latest" defer></script>
+    <script src="js/script.js" defer></script>
 </head>
 
 <body>
 
-    <!-- Navbar -->
+    <!-- HEADER -->
     <header id="header">
-        <nav class="navbar">
+        <nav class="navbar container">
+
             <a href="#home" class="logo">Amina<span>.</span></a>
 
-            <ul class="nav-links">
+            <button class="menu-toggle"
+                    aria-label="Open navigation"
+                    aria-expanded="false"
+                    aria-controls="navLinks">
+                <i data-lucide="menu"></i>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#education">Education</a></li>
@@ -40,359 +48,459 @@
 
             <a href="#contact" class="nav-btn">Let's Connect</a>
 
-            <button class="menu-toggle" aria-label="Open navigation">
-                <i data-lucide="menu"></i>
-            </button>
         </nav>
     </header>
 
+
     <main>
 
-        <!-- 01. Hero -->
+        <!-- HOME / HERO -->
         <section id="home" class="hero">
-            <!-- Content will be added -->
-             <div class="hero-content">
 
-    <div class="hero-text">
-        <span class="tagline">Currently Pursuing BSIT</span>
+            <div class="hero-content container">
 
-        <h1>
-            Hi, I'm <span class="highlight">Amina</span>
-        </h1>
+                <div class="hero-text">
 
-        <h2>Information Technology Student</h2>
+                    <span class="tagline">
+                        Information Technology Student
+                    </span>
 
-        <p>
-            I am an enthusiastic IT student at the University of Sindh,
-            passionate about learning technology, exploring new ideas,
-            and building my skills for the future.
-        </p>
+                    <h1>
+                        Hi, I'm <span class="highlight">Amina</span>
+                    </h1>
 
-        <div class="hero-buttons">
-            <a href="#projects" class="btn">Explore My Work</a>
-            <a href="#contact" class="btn btn-outline">Let's Connect</a>
-        </div>
-    </div>
+                    <h2>IT Student & Web Developer</h2>
 
-    <div class="hero-image">
-        <img
-            src="assests/images/1imge.jpg"
-            alt="Amina's profile photo"
-        >
-    </div>
+                    <p>
+                        I am an Information Technology student at the
+                        University of Sindh. I enjoy exploring technology,
+                        learning new concepts, and creating websites
+                        using modern web technologies.
+                    </p>
 
-</div>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn">
+                            Explore My Work
+                            <i data-lucide="arrow-up-right"></i>
+                        </a>
+
+                        <a href="#contact" class="btn btn-outline">
+                            Let's Connect
+                        </a>
+                    </div>
+
+                </div>
+
+                <div class="hero-image">
+                    <img
+                        src="assets/images/amina-profile.jpg"
+                        alt="Amina's profile photo"
+                    >
+                </div>
+
+            </div>
+
         </section>
 
-        <!-- 02. About Me -->
+
+        <!-- ABOUT -->
         <section id="about" class="section">
+
             <div class="container">
 
-    <div class="section-heading">
-        <span>Get To Know Me</span>
-        <h2>About Me</h2>
-        <p>A little introduction about who I am and what I do.</p>
-    </div>
+                <div class="section-heading">
+                    <span>Get To Know Me</span>
+                    <h2>About Me</h2>
+                    <p>A little introduction about who I am.</p>
+                </div>
 
-    <div class="about-content">
+                <div class="about-content">
 
-        <div class="about-text">
-            <h3>Hello! I'm Amina</h3>
+                    <div class="about-text">
 
-            <p>
-                I am an Information Technology student at the
-                University of Sindh. I enjoy exploring technology
-                and learning how digital solutions can make
-                everyday tasks easier.
-            </p>
+                        <h3>Hello! I'm Amina</h3>
 
-            <p>
-                I believe in continuous learning, improving my
-                knowledge, and developing practical skills through
-                academic activities and personal learning.
-            </p>
-        </div>
+                        <p>
+                            I am an Information Technology student at
+                            the University of Sindh with an interest
+                            in web development and modern technologies.
+                        </p>
 
-        <div class="about-details">
+                        <p>
+                            Throughout my academic journey, I have
+                            explored different areas of computing,
+                            including programming, data science,
+                            artificial intelligence and cloud computing.
+                        </p>
 
-            <div class="card">
-                <h4>Education</h4>
-                <p>BS Information Technology</p>
+                        <p>
+                            I enjoy learning new skills and applying
+                            my knowledge through practical projects.
+                        </p>
+
+                    </div>
+
+                    <div class="about-details">
+
+                        <div class="card">
+                            <i data-lucide="graduation-cap"></i>
+                            <h4>Education</h4>
+                            <p>BS Information Technology</p>
+                        </div>
+
+                        <div class="card">
+                            <i data-lucide="university"></i>
+                            <h4>University</h4>
+                            <p>University of Sindh</p>
+                        </div>
+
+                        <div class="card">
+                            <i data-lucide="laptop"></i>
+                            <h4>Interests</h4>
+                            <p>Web Development & Technology</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
             </div>
 
-            <div class="card">
-                <h4>University</h4>
-                <p>University of Sindh</p>
-            </div>
-
-            <div class="card">
-                <h4>Current Focus</h4>
-                <p>Learning and Skill Development</p>
-            </div>
-
-        </div>
-
-    </div>
-
-</div>
         </section>
 
-        <!-- 03. Career Objective -->
-        <section id="objective" class="section">
-            <div class="container">
 
-    <div class="section-heading">
-        <span>My Future Goals</span>
-        <h2>Career Objective</h2>
-        <p>What I aim to achieve in my professional journey.</p>
-    </div>
-
-    <div class="objective-card card">
-        <div class="objective-icon">
-            <i data-lucide="target"></i>
-        </div>
-
-        <h3>Building My Future in Technology</h3>
-
-        <p>
-            My objective is to build a strong foundation in
-            Information Technology and continuously improve
-            my technical and problem-solving skills. I aim to
-            gain practical experience, explore modern
-            technologies, and contribute to meaningful
-            projects while growing as a professional in the
-            IT industry.
-        </p>
-    </div>
-
-</div>
-        </section>
-
-        <!-- 04. Education -->
+        <!-- EDUCATION -->
         <section id="education" class="section">
-        </section>
 
-        <!-- 05. Technical Skills -->
-        <section id="skills" class="section">
             <div class="container">
 
-    <div class="section-heading">
-        <span>What I'm Learning</span>
-        <h2>Technical Skills</h2>
-        <p>
-            My current technical knowledge and the skills
-            I am developing through learning and practice.
-        </p>
-    </div>
-
-    <div class="skills-grid">
-
-        <div class="skill-card card">
-            <div class="skill-icon">
-                <i data-lucide="monitor"></i>
-            </div>
-
-            <h3>Computer Fundamentals</h3>
-
-            <p>
-                Basic understanding of computer operations,
-                file management, hardware and software.
-            </p>
-
-            <span class="skill-level">Basic Knowledge</span>
-        </div>
-
-        <div class="skill-card card">
-            <div class="skill-icon">
-                <i data-lucide="code"></i>
-            </div>
-
-            <h3>HTML</h3>
-
-            <p>
-                Learning to structure web pages using
-                headings, paragraphs, links and sections.
-            </p>
-
-            <span class="skill-level">Currently Learning</span>
-        </div>
-
-        <div class="skill-card card">
-            <div class="skill-icon">
-                <i data-lucide="palette"></i>
-            </div>
-
-            <h3>CSS</h3>
-
-            <p>
-                Practicing colors, layouts, styling and
-                responsive website design.
-            </p>
-
-            <span class="skill-level">Currently Learning</span>
-        </div>
-
-        <div class="skill-card card">
-            <div class="skill-icon">
-                <i data-lucide="file-code"></i>
-            </div>
-
-            <h3>JavaScript</h3>
-
-            <p>
-                Exploring basic programming concepts
-                and interactive web page functionality.
-            </p>
-
-            <span class="skill-level">Beginner</span>
-        </div>
-
-        <div class="skill-card card">
-            <div class="skill-icon">
-                <i data-lucide="git-branch"></i>
-            </div>
-
-            <h3>Git & GitHub</h3>
-
-            <p>
-                Learning version control, repositories
-                and the process of publishing projects.
-            </p>
-
-            <span class="skill-level">Currently Learning</span>
-        </div>
-
-        <div class="skill-card card">
-            <div class="skill-icon">
-                <i data-lucide="file-spreadsheet"></i>
-            </div>
-
-            <h3>Microsoft Office</h3>
-
-            <p>
-                Developing practical knowledge of
-                document creation and office applications.
-            </p>
-
-            <span class="skill-level">Basic Knowledge</span>
-        </div>
-
-    </div>
-
-</div>
-        </section>
-
-
-            
-<section id="projects" class="section">
-    <div class="container">
-
-        <div class="section-heading">
-            <span>MY WORK</span>
-            <h2>Featured Projects</h2>
-            <p>Some of the websites I have created using web technologies.</p>
-        </div>
-
-        <div class="projects-grid">
-
-            <!-- Royal Taste -->
-            <div class="project-card">
-                <div class="project-image">
-                    <img src="assests/images/royal-taste.png"
-                         alt="Royal Taste Premium Restaurant Website">
+                <div class="section-heading">
+                    <span>My Academic Journey</span>
+                    <h2>Education</h2>
+                    <p>My educational background and academic journey.</p>
                 </div>
 
-                <div class="project-content">
-                    <h3>Royal Taste | Premium Restaurant</h3>
-                    <p>
-                        A premium restaurant website featuring an elegant
-                        design and a user-friendly interface.
-                    </p>
+                <div class="education-card card">
 
-                    <div class="project-tags">
-                        <span>HTML</span>
-                        <span>CSS</span>
-                        <span>JavaScript</span>
+                    <div class="education-icon">
+                        <i data-lucide="graduation-cap"></i>
                     </div>
 
-                    <a href="https://royal-taste-resturant-project.netlify.app/"
-                       target="_blank" rel="noopener noreferrer"
-                       class="project-link">
-                        Live Preview <i data-lucide="external-link"></i>
-                    </a>
-                </div>
-            </div>
+                    <div class="education-info">
+                        <span class="education-status">
+                            Currently Pursuing
+                        </span>
 
-            <!-- Bright Future School -->
-            <div class="project-card">
-                <div class="project-image">
-                    <img src="assests/images/bright-future.png"
-                         alt="Bright Future School Website">
-                </div>
+                        <h3>
+                            Bachelor of Science in Information Technology
+                        </h3>
 
-                <div class="project-content">
-                    <h3>Bright Future School</h3>
-                    <p>
-                        A school website designed to present educational
-                        information through a clean and accessible layout.
-                    </p>
+                        <h4>University of Sindh</h4>
 
-                    <div class="project-tags">
-                        <span>HTML</span>
-                        <span>CSS</span>
-                        <span>JavaScript</span>
+                        <p>
+                            Studying Information Technology and exploring
+                            different areas of computer science,
+                            programming and modern technologies.
+                        </p>
                     </div>
 
-                    <a href="https://bright-future-school-project.netlify.app/"
-                       target="_blank" rel="noopener noreferrer"
-                       class="project-link">
-                        Live Preview <i data-lucide="external-link"></i>
-                    </a>
                 </div>
+
             </div>
 
-        </div>
-    </div>
-</section>
-
-   
-
-        <!-- 07. Project Case Study -->
-        <section id="case-study" class="section">
         </section>
 
-        <!-- 08. Experience / Training -->
-        <section id="experience" class="section">
+
+        <!-- SKILLS -->
+        <section id="skills" class="section">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <span>My Technical Knowledge</span>
+                    <h2>Skills & Knowledge</h2>
+                    <p>
+                        Technologies and academic subjects I have
+                        studied and explored.
+                    </p>
+                </div>
+
+                <div class="skills-grid">
+
+                    <div class="skill-card card">
+                        <i data-lucide="code" class="skill-icon"></i>
+                        <h3>HTML</h3>
+                        <p>Structuring web pages and website content.</p>
+                    </div>
+
+                    <div class="skill-card card">
+                        <i data-lucide="palette" class="skill-icon"></i>
+                        <h3>CSS</h3>
+                        <p>Website styling, layouts and responsive design.</p>
+                    </div>
+
+                    <div class="skill-card card">
+                        <i data-lucide="file-code" class="skill-icon"></i>
+                        <h3>JavaScript</h3>
+                        <p>Programming fundamentals and interactive websites.</p>
+                    </div>
+
+                    <div class="skill-card card">
+                        <i data-lucide="terminal" class="skill-icon"></i>
+                        <h3>C++ & Java</h3>
+                        <p>Programming concepts and problem-solving.</p>
+                    </div>
+
+                    <div class="skill-card card">
+                        <i data-lucide="git-branch" class="skill-icon"></i>
+                        <h3>Git & GitHub</h3>
+                        <p>Version control and project repositories.</p>
+                    </div>
+
+                    <div class="skill-card card">
+                        <i data-lucide="database" class="skill-icon"></i>
+                        <h3>Data Science & Data Mining</h3>
+                        <p>Academic knowledge of data analysis and mining.</p>
+                    </div>
+
+                    <div class="skill-card card">
+                        <i data-lucide="brain" class="skill-icon"></i>
+                        <h3>Artificial Intelligence</h3>
+                        <p>Academic understanding of AI concepts.</p>
+                    </div>
+
+                    <div class="skill-card card">
+                        <i data-lucide="cloud" class="skill-icon"></i>
+                        <h3>Cloud Computing</h3>
+                        <p>Cloud technologies and computing concepts.</p>
+                    </div>
+
+                    <div class="skill-card card">
+                        <i data-lucide="globe" class="skill-icon"></i>
+                        <h3>Web Development</h3>
+                        <p>Website development using HTML, CSS and JavaScript.</p>
+                    </div>
+
+                </div>
+
+            </div>
+
         </section>
 
-        <!-- 09. Certifications -->
-        <section id="certifications" class="section">
+
+        <!-- PROJECTS -->
+        <section id="projects" class="section">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <span>My Work</span>
+                    <h2>Featured Projects</h2>
+                    <p>
+                        A selection of websites I have developed
+                        using web technologies.
+                    </p>
+                </div>
+
+                <div class="projects-grid">
+
+                    <!-- PROJECT 1 -->
+                    <article class="project-card">
+
+                        <div class="project-image">
+                            <img
+                                src="assets/images/royal-taste.png"
+                                alt="Royal Taste Premium Restaurant website screenshot"
+                                loading="lazy"
+                            >
+                        </div>
+
+                        <div class="project-content">
+
+                            <h3>Royal Taste | Premium Restaurant</h3>
+
+                            <p>
+                                A premium restaurant website featuring
+                                an elegant design and an attractive
+                                user interface.
+                            </p>
+
+                            <div class="project-tags">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                            </div>
+
+                            <a
+                                href="https://royal-taste-resturant-project.netlify.app/"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="project-link"
+                            >
+                                Live Preview
+                                <i data-lucide="external-link"></i>
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- PROJECT 2 -->
+                    <article class="project-card">
+
+                        <div class="project-image">
+                            <img
+                                src="assets/images/bright-future.png"
+                                alt="Bright Future School website screenshot"
+                                loading="lazy"
+                            >
+                        </div>
+
+                        <div class="project-content">
+
+                            <h3>Bright Future School</h3>
+
+                            <p>
+                                A school website designed to present
+                                educational information through a
+                                clean and user-friendly layout.
+                            </p>
+
+                            <div class="project-tags">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                            </div>
+
+                            <a
+                                href="https://bright-future-school-project.netlify.app/"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="project-link"
+                            >
+                                Live Preview
+                                <i data-lucide="external-link"></i>
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
         </section>
 
-        <!-- 10. Achievements -->
-        <section id="achievements" class="section">
-        </section>
 
-        <!-- 11. Resume -->
-        <section id="resume" class="section">
-        </section>
-
-        <!-- 12. Professional Profiles -->
-        <section id="profiles" class="section">
-        </section>
-
-        <!-- 13. Contact -->
+        <!-- CONTACT -->
         <section id="contact" class="section">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <span>Get In Touch</span>
+                    <h2>Let's Connect</h2>
+                    <p>
+                        Feel free to reach out for questions,
+                        collaboration or professional connections.
+                    </p>
+                </div>
+
+                <div class="contact-content">
+
+                    <div class="contact-info">
+
+                        <h3>Let's Talk</h3>
+
+                        <p>
+                            I'm always interested in connecting with
+                            people, sharing ideas and learning about
+                            new opportunities in technology.
+                        </p>
+
+                        <a
+                            href="mailto:amnahasulak16@gmail.com"
+                            class="contact-item"
+                        >
+                            <i data-lucide="mail"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p>amnahasulak16@gmail.com</p>
+                            </div>
+                        </a>
+
+                        <a
+                            href="https://github.com/Amna-Hasil"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="contact-item"
+                        >
+                            <i data-lucide="github"></i>
+                            <div>
+                                <h4>GitHub</h4>
+                                <p>Visit my GitHub profile</p>
+                            </div>
+                        </a>
+
+                    </div>
+
+                    <div class="contact-decoration">
+                        <i data-lucide="send"></i>
+                        <h3>Have an idea?</h3>
+                        <p>
+                            Let's connect and explore the possibilities
+                            of technology together.
+                        </p>
+                        <a
+                            href="mailto:amnahasulak16@gmail.com"
+                            class="btn"
+                        >
+                            Send an Email
+                            <i data-lucide="arrow-up-right"></i>
+                        </a>
+                    </div>
+
+                </div>
+
+            </div>
+
         </section>
 
     </main>
 
-    <!-- 14. Footer -->
-    <footer id="footer">
-    </footer>
 
-    <!-- JavaScript -->
-    <script src="js/script.js"></script>
+    <!-- FOOTER -->
+    <footer id="footer">
+
+        <div class="footer-content container">
+
+            <a href="#home" class="footer-logo">
+                Amina<span>.</span>
+            </a>
+
+            <p>
+                Learning, creating and growing through technology.
+            </p>
+
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <div class="footer-bottom">
+                <p>
+                    &copy; <span id="currentYear"></span>
+                    Amina. All rights reserved.
+                </p>
+            </div>
+
+        </div>
+
+    </footer>
 
 </body>
 </html>
